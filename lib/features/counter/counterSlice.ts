@@ -1,6 +1,6 @@
 import { createSlice } from '@reduxjs/toolkit'
 import type { PayloadAction } from '@reduxjs/toolkit'
-import type { RootState } from '../../app/store'
+
 
 // Define a type for the slice state
 interface CounterState {
@@ -9,11 +9,11 @@ interface CounterState {
 
 // Define the initial state using that type
 const initialState: CounterState = {
-  value: 0,
+  value: 10,
 }
 
 export const counterSlice = createSlice({
-  name: 'counter',
+  name: "counter",
   // `createSlice` will infer the state type from the `initialState` argument
   initialState,
   reducers: {
@@ -29,10 +29,11 @@ export const counterSlice = createSlice({
     },
   },
 })
-
+//  export action of reducer
 export const { increment, decrement, incrementByAmount } = counterSlice.actions
 
-// Other code such as selectors can use the imported `RootState` type
-export const selectCount = (state: RootState) => state.counter.value
-
+// 3. Export Reducer
 export default counterSlice.reducer
+
+
+

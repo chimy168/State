@@ -1,8 +1,6 @@
 import { configureStore } from '@reduxjs/toolkit'
-import { counterSlice } from './features/counter/counterSlice'
-import { Counter } from './features/counter/counter'
+import  counterSlice  from './features/counter/counterSlice'
 
-// ...
 
 export const makeStore = () => {
 return configureStore({
@@ -13,7 +11,7 @@ reducer: {
 }
   
 
-
+// Infer 
 export type AppStore = ReturnType<typeof makeStore>
 
 export type RootState = ReturnType<AppStore['getState']>
